@@ -1,6 +1,6 @@
-Welcome to the HavocBot wiki!
+# Welcome to the HavocBot wiki!
 
-Functionality Pages
+## Functionality Pages:
 * [FFXIV Character Functionality](https://github.com/Jamiesonnc/HavocBot/wiki/Character-Functionality)
 * [Code Dictionary Functionality](https://github.com/Jamiesonnc/HavocBot/wiki/Code-Dictionary-Functionality)
 * [Event Calendar Functionality](https://github.com/Jamiesonnc/HavocBot/wiki/Event-Calandar-Functionality)
