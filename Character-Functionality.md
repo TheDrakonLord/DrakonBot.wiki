@@ -1,6 +1,6 @@
 ## Description
 
-The Bot's character functionality allows users to save their Final Fantasy XIV character information and display it using the commands !iam and !whoami respectively. Users can also view other users characters using the !whois command.
+The Bot's character functionality allows users to save their Final Fantasy XIV character information and display it using the commands !iam and !whoami respectively. Users can also view other users characters using the !whois command. The use of these commands is restricted to whichever channel !setTarget has been used in (See bot utility functions).
 
 ## Details
 
