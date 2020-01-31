@@ -10,4 +10,6 @@ Within the bot, a timer ticks once per minute. Every time this timer ticks, it c
 
 ![Event Announcement Example](https://i.imgur.com/bsIFZFj.png)
 
-Additionally, users can use the !showevent command to view any event stored within the bot (so long as the event is active). Furthermore, users can use !rsvp to add their name to the event, indicating their interest in attending. Users can also use !editevent to change various paramaters of the event. Such as the events date, mentions options, and more. The only field that cannot be modified is the event name as the bot uses the event name as the "index". In other words, no two active events may have the same name and once made an event's name may not be changed. This was implemented to allow users to retrieve events based on their name rather than a difficult to remember numeric ID.
+Additionally, users can use the !showevent command to view any event stored within the bot (so long as the event is active). 
+Furthermore, users can use !rsvp to add their name to the event, indicating their interest in attending. 
+Users can also use !editevent to change various parameters of the event. Such as the events date, mentions options, and more. The only field that cannot be modified is the event name as the bot uses the event name as the "index". In other words, no two active events may have the same name and once made an event's name may not be changed. This was implemented to allow users to retrieve events based on their name rather than a difficult to remember numeric ID.
