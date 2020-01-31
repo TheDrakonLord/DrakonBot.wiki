@@ -4,7 +4,7 @@ The Bot's character functionality allows users to save their Final Fantasy XIV c
 
 ## Details
 
-The bot retrieves character information by making calls to the [https://xivapi.com/](XIV API). These calls return information in JSON format. When the !iam command is used, only the information necessary to retrieve the character data is stored. Upon successful retrieval a message is displayed to the user.
+The bot retrieves character information by making calls to the [https://xivapi.com/](XIV API) . These calls return information in JSON format. When the !iam command is used, only the information necessary to retrieve the character data is stored. Upon successful retrieval a message is displayed to the user.
 
 ![Character save success](https://i.imgur.com/6zjSrnO.png)
 
