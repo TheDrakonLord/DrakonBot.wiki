@@ -27,3 +27,7 @@ With Maintenance news items, the bot performs another function. Whenever the bot
 ### Sample "Maintenance" Embed
 
 ![Maintenance Embed Example](https://i.imgur.com/EtPsW7O.png)
+
+### Sample !maint command
+
+![maint command example](https://i.imgur.com/VoSOk5d.png)
